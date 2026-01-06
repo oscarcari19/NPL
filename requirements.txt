@@ -1,0 +1,30 @@
+# Sistema Inteligente de Detección y Reportes
+# Entorno Virtual con CUDA (obligatorio)
+
+# Video Processing
+opencv-python>=4.8.0
+
+# Deep Learning Framework con CUDA 11.8 (OBLIGATORIO)
+torch>=2.1.0,<3.0
+torchvision>=0.16.0,<1.0
+torchaudio>=2.1.0,<3.0
+
+# Object Detection (sin descargar modelos, cargará localmente)
+ultralytics>=8.0.0
+
+# NLP and Transformers
+transformers>=4.35.0
+tokenizers>=0.14.0
+
+# Utilidades
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# INSTALACIÓN (IMPORTANTE):
+# En Windows con entorno virtual:
+#   python -m venv venv
+#   venv\Scripts\activate
+#   pip install --upgrade pip
+#   pip install -r requirements.txt --index-url https://download.pytorch.org/whl/cu118
+#
+# CUDA es OBLIGATORIO - No hay fallback a CPU
